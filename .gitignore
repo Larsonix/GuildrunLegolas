@@ -1,0 +1,10 @@
+# Build output
+bin/
+obj/
+
+# Editors / OS
+.vs/
+.idea/
+*.user
+Thumbs.db
+desktop.ini
